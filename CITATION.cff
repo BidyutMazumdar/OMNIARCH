@@ -1,0 +1,138 @@
+
+cff-version: 1.2.0
+
+message: >-
+  If you use, reference, evaluate, or cite the O.M.N.I.A.R.C.H
+  Master Commercial Intellectual Property Portfolio or its
+  documented software and technical assets, please cite the
+  specific master archive publication using the metadata in
+  this file. Citation does not grant commercial usage rights,
+  implementation permission, sublicensing rights, or any
+  other intellectual property authorization.
+
+title: >-
+  O.M.N.I.A.R.C.H™ — Omniversal Meta-Architecture for
+  Non-Interruptible, Absolute, Regenerative Civilizational
+  Hegemony: Ultra-Sovereign Meta-Architecture and Terminal
+  Civilizational Enterprise Architecture (TCEA) — Unified
+  Master Commercial Intellectual Property Portfolio,
+  Proprietary Software Architecture, Commercial Licensing
+  Systems and Technical Asset Archive
+
+abstract: >-
+  O.M.N.I.A.R.C.H™ is a consolidated proprietary commercial
+  intellectual property portfolio and technical master
+  archive documenting Ultra-Sovereign Meta-Architecture,
+  Terminal Civilizational Enterprise Architecture (TCEA),
+  software-related technical assets, implementation
+  specifications, commercial licensing and entitlement
+  structures, royalty computation materials, integration
+  references, asset identification, and historical
+  source-version provenance.
+
+  Master Archive Publication Version 1.0.0 consolidates
+  the identified historical source releases 1.0.0, 2.0.0,
+  2.1.0, and 2.2.0 into a unified archival distribution.
+  The consolidated publication preserves the distinction
+  between the master archive version and the historical
+  source release identities.
+
+  The archive includes documented architectural materials,
+  software-related implementation components, technical
+  documentation, licensing specifications, royalty
+  administration references, source provenance records,
+  archival indexes, manifests, and integrity-related
+  verification records, to the extent established by the
+  deposited materials.
+
+  Its commercial orientation concerns proprietary
+  technology asset identification, controlled technical
+  evaluation, intellectual property administration,
+  authorized commercial licensing, licensee-operated
+  implementation, contractual royalty administration,
+  and permitted technology integration.
+
+  Inclusion of documentation, source code, specifications,
+  interfaces, or verification records does not independently
+  establish production readiness, enterprise-scale
+  operational capability, external certification,
+  regulatory compliance, commercial deployment,
+  enforceable exclusivity, or executed licensing agreements.
+
+  The archive is a consolidated commercial intellectual
+  property and technical asset publication. Its scope,
+  implementation maturity, ownership, and permitted
+  exploitation remain subject to the actual deposited
+  materials, applicable rights, third-party licences,
+  relevant evidence, and legally valid authorization.
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+version: 1.0.0
+
+date-released: "2026-12-01"
+
+doi: "10.5281/zenodo.24652956"
+
+identifiers:
+  - description: >-
+      Version-specific DOI for the O.M.N.I.A.R.C.H
+      Unified Master Commercial Intellectual Property
+      Portfolio and Technical Asset Archive,
+      Master Archive Publication Version 1.0.0.
+    type: doi
+    value: "10.5281/zenodo.24652956"
+
+  - description: >-
+      All-versions DOI identifying the overarching
+      Zenodo record and resolving to its latest
+      registered publication version.
+    type: doi
+    value: "10.5281/zenodo.24652955"
+
+  - description: >-
+      Historical foundational publication reference
+      for O.M.N.I.A.R.C.H Ultra-Sovereign Meta-Architecture
+      and Terminal Civilizational Enterprise Architecture.
+    type: doi
+    value: "10.5281/zenodo.18292597"
+
+  - description: >-
+      Historical foundational publication reference
+      for O.M.N.I.A.R.C.H Omniversal Meta-Architecture
+      and Terminal Civilizational Enterprise Architecture.
+    type: doi
+    value: "10.5281/zenodo.18291886"
+
+keywords:
+  - O.M.N.I.A.R.C.H
+  - Commercial Intellectual Property
+  - Proprietary Technology Assets
+  - Software Architecture
+  - Ultra-Sovereign Meta-Architecture
+  - Terminal Civilizational Enterprise Architecture
+  - TCEA
+  - Commercial IP Licensing
+  - Intellectual Property Rights Management
+  - Licensee Authorization
+  - Commercial Entitlement Architecture
+  - Royalty Computation
+  - Royalty Administration
+  - Technical Asset Registry
+  - Asset Provenance
+  - Software Implementation
+  - Integration Architecture
+  - Technical Documentation
+  - Master Archive
+  - Historical Version Consolidation
+  - Archival Integrity
+  - Technology Due Diligence
+
+license: "LicenseRef-Proprietary-Commercial-IP"
+
+repository-code: "https://github.com/BidyutMazumdar/OMNIARCH"
+
+url: "https://zenodo.org/records/24652956"
